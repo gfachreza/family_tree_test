@@ -1,4 +1,4 @@
-# Glynac Family Tree - Coding Challenge
+# Family Tree - Coding Challenge
 
 ## Overview
 
