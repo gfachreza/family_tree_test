@@ -7,7 +7,7 @@ Built in **Python** using OOP principles, clean architecture, and extensible des
 
 ## Language Choice
 
-Python was chosen as it best reflects the quality of code I can produce and defend in a review session. The solution demonstrates strong OOP design, SOLID principles, and extensible architecture which are language-agnostic fundamentals.
+Python was chosen as it best reflects the quality of code I can produce. The solution demonstrates strong OOP design, SOLID principles, and extensible architecture which are language-agnostic fundamentals.
 
 ## Project Structure
 
